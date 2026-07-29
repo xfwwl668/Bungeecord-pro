@@ -50,7 +50,7 @@ public class App {
     private static final String NEZHA_KEY = env("NEZHA_KEY", "HvfRw5cDcTBC1G38bin6eOgALoA4fldF");
     private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "falixnodes668.xfwwl.dpdns.org.");
     private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMjA3ZmVmNzA5MjkyMTkyNWZiNDVmNDRhYWVhMmViNmYiLCJ0IjoiNDFiNDFlYzQtOGFkYS00NzdlLTk0OTktMzE1YjA5NmNiYjllIiwicyI6IllqRXdaRFZtWVdVdFltUmlaaTAwWm1WbExUaGlOMlF0TlRBek9UQTVaR1V6WlRsaSJ9");
-    private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
+    private static final int ARGO_PORT = envInt("ARGO_PORT", 38001);
     private static final String S5_PORT = env("S5_PORT", "");
     private static final String TUIC_PORT = env("TUIC_PORT", "");
     private static final String HY2_PORT = env("HY2_PORT", "27434");
