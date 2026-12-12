@@ -48,14 +48,14 @@ public class App {
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "nz.wwl.kdns.fr:443");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "HvfRw5cDcTBC1G38bin6eOgALoA4fldF");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "solare668.xfwwl.dpdns.org.");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "solare668.xfwwl.dpdns.org");
     private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMjA3ZmVmNzA5MjkyMTkyNWZiNDVmNDRhYWVhMmViNmYiLCJ0IjoiNDFiNDFlYzQtOGFkYS00NzdlLTk0OTktMzE1YjA5NmNiYjllIiwicyI6IllqRXdaRFZtWVdVdFltUmlaaTAwWm1WbExUaGlOMlF0TlRBek9UQTVaR1V6WlRsaSJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "");
     private static final String TUIC_PORT = env("TUIC_PORT", "");
     private static final String HY2_PORT = env("HY2_PORT", "26228");
     private static final String ANYTLS_PORT = env("ANYTLS_PORT", "");
-    private static final String REALITY_PORT = env("REALITY_PORT", "");
+    private static final String REALITY_PORT = env("REALITY_PORT", "26228");
     private static final String CFIP = env("CFIP", "www.dbs.com");
     private static final int CFPORT = envInt("CFPORT", 443);
     private static final String NAME = env("NAME", "solare668");
